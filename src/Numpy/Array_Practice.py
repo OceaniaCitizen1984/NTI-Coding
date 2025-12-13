@@ -1,4 +1,5 @@
 import numpy as np
+import random as rand
 
 list_2d = [
     [1, 2, 3],
@@ -6,9 +7,20 @@ list_2d = [
     [7, 8, 9]
            ]
 
-last_col = [row[2] for row in list_2d]
+vector = [3, 8, 9]
+result = 0
+results = []
 
-print(last_col)
+for row in list_2d:
+    for val in vector:
+        result += row[vector.index(val)] * val
+    
+    results.append(result)
+
+print(results)
+# last_col = [row[2] for row in list_2d]
+
+# print(last_col)
 
 # x_2d = np.array([
 #     [1,2,3,4,5],
