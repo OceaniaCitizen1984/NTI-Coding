@@ -1,0 +1,16 @@
+import numpy as np
+
+matrix_5d = [
+    [1, 2, 3, 4],
+    [4, 6, 8, 2],
+    [5, 32, 12, 43],
+    [3, 5, 2, 3],
+    [11, 43, 16, 12]
+]
+
+np_matrix = np.array(matrix_5d)
+np_vector = np.array([4, 3, 2])
+
+slice_diced = np_matrix[:3,:3]
+
+print(slice_diced * np_vector)
