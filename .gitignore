@@ -1,2 +1,6 @@
 tempCodeRunnerFile.py
 __pycache__/
+.vscode
+src/gemini_api/secrets/*
+shell.nix
+.venv/
